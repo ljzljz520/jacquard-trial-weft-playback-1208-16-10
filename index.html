@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>花样播放器 · 试纬 / 布面分隔</title>
+<link rel="stylesheet" href="src/player/styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo" aria-hidden="true"></span>
+    <div>
+      <h1>花样播放器</h1>
+      <p class="sub">调机试纬与正式布面分栏 · 边喂边停</p>
+    </div>
+  </div>
+  <div class="chips">
+    <div class="chip" id="chip-input"><span class="dot"></span><b>输入</b><span id="input-state">待机</span></div>
+    <div class="chip" id="chip-fsm"><span class="dot"></span><b>状态机</b><span id="fsm-state">空闲</span></div>
+    <div class="chip" id="chip-cloth"><span class="dot"></span><b>布面</b><span id="cloth-state">0 纬</span></div>
+    <div class="chip" id="chip-flag"><span class="dot"></span><b>备注“试织结束”</b><span id="flag-state">仅记录</span></div>
+  </div>
+</header>
+
+<section class="controls" aria-label="播放控制">
+  <label class="file">
+    <input type="file" id="file-input" accept=".wrp,.txt,text/plain" />
+    <span>选择样带</span>
+  </label>
+  <button id="btn-sample" class="primary">载入样例（26 段）</button>
+  <button id="btn-start" disabled>开始播放</button>
+  <button id="btn-cut" class="danger" disabled>掐断输入</button>
+  <button id="btn-reset" disabled>重置</button>
+  <div class="rate">
+    <label for="rate-select">喂入速率</label>
+    <select id="rate-select">
+      <option value="demo">演示 · 2 KiB/s</option>
+      <option value="six">满载 · 6 MiB/s</option>
+      <option value="instant">瞬时</option>
+    </select>
+  </div>
+  <div class="speed">
+    <label for="speed-range">画面节奏</label>
+    <input type="range" id="speed-range" min="1" max="10" value="6" />
+  </div>
+</section>
+
+<main class="stage">
+  <section class="lane trial" aria-label="调机试纬区">
+    <header class="lane-head">
+      <div>
+        <h2>调机试纬</h2>
+        <p>未过尾符的纬行不进入布面</p>
+      </div>
+      <span class="lane-badge">TRIAL</span>
+    </header>
+    <div class="canvas-wrap"><canvas id="canvas-trial"></canvas></div>
+    <footer class="lane-foot">
+      <div class="metric"><span class="k">试纬</span><span class="v" id="trial-count">0</span></div>
+      <div class="metric"><span class="k">拒收</span><span class="v" id="trial-void">0</span></div>
+      <div class="metric"><span class="k">已显示</span><span class="v" id="trial-shown">0</span></div>
+    </footer>
+    <ul class="weft-list" id="trial-list"></ul>
+  </section>
+
+  <div class="seam" aria-label="尾符分隔">
+    <div class="seam-line"></div>
+    <div class="seam-label">
+      <span id="seam-text">尾符未确认</span>
+      <small id="seam-sub">正式首纬 —</small>
+    </div>
+    <div class="seam-line"></div>
+  </div>
+
+  <section class="lane cloth" aria-label="正式布面区">
+    <header class="lane-head">
+      <div>
+        <h2>正式布面</h2>
+        <p>仅尾符提交后的纬行计入</p>
+      </div>
+      <span class="lane-badge">CLOTH</span>
+    </header>
+    <div class="canvas-wrap"><canvas id="canvas-cloth"></canvas></div>
+    <footer class="lane-foot">
+      <div class="metric"><span class="k">布面</span><span class="v" id="cloth-count">0</span></div>
+      <div class="metric"><span class="k">完成段</span><span class="v" id="cloth-done">0 / 26</span></div>
+      <div class="metric"><span class="k">已显示</span><span class="v" id="cloth-shown">0</span></div>
+    </footer>
+    <ul class="weft-list" id="cloth-list"></ul>
+  </section>
+</main>
+
+<section class="console">
+  <div class="console-head">
+    <h2>事件流</h2>
+    <div class="console-tools">
+      <span id="thr-readout" class="thr">— MiB/s</span>
+      <button id="btn-selfcheck">四核吞吐自检</button>
+      <button id="btn-clear">清空</button>
+    </div>
+  </div>
+  <ol class="log" id="log" aria-live="polite"></ol>
+</section>
+
+<div class="statusbar">
+  <span id="status-text">等待载入样带</span>
+  <span id="status-note" class="note">备注里的“试织结束”只是注释，不触发状态切换。</span>
+</div>
+
+<script type="module" src="src/player/main.js"></script>
+</body>
+</html>

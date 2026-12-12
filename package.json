@@ -1,0 +1,17 @@
+{
+  "name": "pattern-player",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "调机试纬 / 正式布面 分栏花样播放器",
+  "scripts": {
+    "samples": "node scripts/build-samples.mjs",
+    "test": "node --test test/*.test.mjs",
+    "bench": "node scripts/bench-throughput.mjs 48",
+    "serve": "node scripts/serve.mjs",
+    "test:ui": "node scripts/run-ui-tests.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  }
+}

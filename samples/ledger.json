@@ -1,0 +1,5755 @@
+{
+  "segments": [
+    {
+      "segmentId": "YG001",
+      "declaredTrial": 5,
+      "declaredOfficial": 9,
+      "officialFirstWeft": "00105",
+      "trial": [
+        {
+          "weftNo": "00100",
+          "remark": "起织点确认",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00101",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00102",
+          "remark": "张力微调后继续",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00103",
+          "remark": "纬密偏松，待复核",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00104",
+          "remark": "换色确认：\"深蓝\"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "00105",
+          "remark": "正式布面首段",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00106",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00107",
+          "remark": "手感确认",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00108",
+          "remark": "色号对照通过",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00109",
+          "remark": "备注里写\"试织结束\"也不算数",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00110",
+          "remark": "边组织稳定",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00111",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00112",
+          "remark": "连续织造",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00113",
+          "remark": "送检取样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG002",
+      "declaredTrial": 4,
+      "declaredOfficial": 9,
+      "officialFirstWeft": "01011",
+      "trial": [
+        {
+          "weftNo": "01007",
+          "remark": "纬密偏松，待复核",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01008",
+          "remark": "换色确认：\"深蓝\"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01009",
+          "remark": "接口处留 2mm 余量",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01010",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "01011",
+          "remark": "边组织稳定",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01012",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01013",
+          "remark": "连续织造",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01014",
+          "remark": "送检取样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01015",
+          "remark": null,
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01016",
+          "remark": "终检前留样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01017",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01018",
+          "remark": "正式布面首段",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01019",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG003",
+      "declaredTrial": 3,
+      "declaredOfficial": 8,
+      "officialFirstWeft": "01017",
+      "trial": [
+        {
+          "weftNo": "01014",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01015",
+          "remark": "边部纱尾清理",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01016",
+          "remark": "对照标准样，色差可接受",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "01017",
+          "remark": "终检前留样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01018",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01019",
+          "remark": "正式布面首段",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01020",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01021",
+          "remark": "手感确认",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01022",
+          "remark": "色号对照通过",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01023",
+          "remark": "备注里写\"试织结束\"也不算数",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01024",
+          "remark": "边组织稳定",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG004",
+      "declaredTrial": 3,
+      "declaredOfficial": 8,
+      "officialFirstWeft": "00103",
+      "trial": [
+        {
+          "weftNo": "00100",
+          "remark": "备注含反斜杠 \\ 与引号 \"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00101",
+          "remark": "停车检查纬纱",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00102",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "00103",
+          "remark": "色号对照通过",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00104",
+          "remark": "备注里写\"试织结束\"也不算数",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00105",
+          "remark": "边组织稳定",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00106",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00107",
+          "remark": "连续织造",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00108",
+          "remark": "送检取样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00109",
+          "remark": null,
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00110",
+          "remark": "终检前留样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG005",
+      "declaredTrial": 8,
+      "declaredOfficial": 6,
+      "officialFirstWeft": "01036",
+      "trial": [
+        {
+          "weftNo": "01028",
+          "remark": "复核张力记录",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01029",
+          "remark": "起织点确认",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01030",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01031",
+          "remark": "张力微调后继续",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01032",
+          "remark": "纬密偏松，待复核",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01033",
+          "remark": "换色确认：\"深蓝\"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01034",
+          "remark": "接口处留 2mm 余量",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01035",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "01036",
+          "remark": "送检取样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01037",
+          "remark": null,
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01038",
+          "remark": "终检前留样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01039",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01040",
+          "remark": "正式布面首段",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01041",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG006",
+      "declaredTrial": 8,
+      "declaredOfficial": 5,
+      "officialFirstWeft": "01043",
+      "trial": [
+        {
+          "weftNo": "01035",
+          "remark": "张力微调后继续",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01036",
+          "remark": "纬密偏松，待复核",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01037",
+          "remark": "换色确认：\"深蓝\"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01038",
+          "remark": "接口处留 2mm 余量",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01039",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01040",
+          "remark": "边部纱尾清理",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01041",
+          "remark": "对照标准样，色差可接受",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01042",
+          "remark": "备注含反斜杠 \\ 与引号 \"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "01043",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01044",
+          "remark": "手感确认",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01045",
+          "remark": "色号对照通过",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01046",
+          "remark": "备注里写\"试织结束\"也不算数",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01047",
+          "remark": "边组织稳定",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG007",
+      "declaredTrial": 5,
+      "declaredOfficial": 5,
+      "officialFirstWeft": "00105",
+      "trial": [
+        {
+          "weftNo": "00100",
+          "remark": "接口处留 2mm 余量",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00101",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00102",
+          "remark": "边部纱尾清理",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00103",
+          "remark": "对照标准样，色差可接受",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00104",
+          "remark": "备注含反斜杠 \\ 与引号 \"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "00105",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00106",
+          "remark": "连续织造",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00107",
+          "remark": "送检取样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00108",
+          "remark": null,
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00109",
+          "remark": "终检前留样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG008",
+      "declaredTrial": 5,
+      "declaredOfficial": 7,
+      "officialFirstWeft": "01054",
+      "trial": [
+        {
+          "weftNo": "01049",
+          "remark": "对照标准样，色差可接受",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01050",
+          "remark": "备注含反斜杠 \\ 与引号 \"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01051",
+          "remark": "停车检查纬纱",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01052",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01053",
+          "remark": "复核张力记录",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "01054",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01055",
+          "remark": "正式布面首段",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01056",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01057",
+          "remark": "手感确认",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01058",
+          "remark": "色号对照通过",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01059",
+          "remark": "备注里写\"试织结束\"也不算数",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01060",
+          "remark": "边组织稳定",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG009",
+      "declaredTrial": 4,
+      "declaredOfficial": 5,
+      "officialFirstWeft": "01060",
+      "trial": [
+        {
+          "weftNo": "01056",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01057",
+          "remark": "复核张力记录",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01058",
+          "remark": "起织点确认",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01059",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "01060",
+          "remark": "备注里写\"试织结束\"也不算数",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01061",
+          "remark": "边组织稳定",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01062",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01063",
+          "remark": "连续织造",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01064",
+          "remark": "送检取样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG010",
+      "declaredTrial": 6,
+      "declaredOfficial": 7,
+      "officialFirstWeft": "00106",
+      "trial": [
+        {
+          "weftNo": "00100",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00101",
+          "remark": "张力微调后继续",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00102",
+          "remark": "纬密偏松，待复核",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00103",
+          "remark": "换色确认：\"深蓝\"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00104",
+          "remark": "接口处留 2mm 余量",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00105",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "00106",
+          "remark": null,
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00107",
+          "remark": "终检前留样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00108",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00109",
+          "remark": "正式布面首段",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00110",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00111",
+          "remark": "手感确认",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00112",
+          "remark": "色号对照通过",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG011",
+      "declaredTrial": 8,
+      "declaredOfficial": 5,
+      "officialFirstWeft": "01078",
+      "trial": [
+        {
+          "weftNo": "01070",
+          "remark": "换色确认：\"深蓝\"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01071",
+          "remark": "接口处留 2mm 余量",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01072",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01073",
+          "remark": "边部纱尾清理",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01074",
+          "remark": "对照标准样，色差可接受",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01075",
+          "remark": "备注含反斜杠 \\ 与引号 \"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01076",
+          "remark": "停车检查纬纱",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01077",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "01078",
+          "remark": "手感确认",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01079",
+          "remark": "色号对照通过",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01080",
+          "remark": "备注里写\"试织结束\"也不算数",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01081",
+          "remark": "边组织稳定",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01082",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG012",
+      "declaredTrial": 7,
+      "declaredOfficial": 6,
+      "officialFirstWeft": "01084",
+      "trial": [
+        {
+          "weftNo": "01077",
+          "remark": "边部纱尾清理",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01078",
+          "remark": "对照标准样，色差可接受",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01079",
+          "remark": "备注含反斜杠 \\ 与引号 \"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01080",
+          "remark": "停车检查纬纱",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01081",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01082",
+          "remark": "复核张力记录",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01083",
+          "remark": "起织点确认",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "01084",
+          "remark": "连续织造",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01085",
+          "remark": "送检取样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01086",
+          "remark": null,
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01087",
+          "remark": "终检前留样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01088",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01089",
+          "remark": "正式布面首段",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG013",
+      "declaredTrial": 8,
+      "declaredOfficial": 8,
+      "officialFirstWeft": "00108",
+      "trial": [
+        {
+          "weftNo": "00100",
+          "remark": "停车检查纬纱",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00101",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00102",
+          "remark": "复核张力记录",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00103",
+          "remark": "起织点确认",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00104",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00105",
+          "remark": "张力微调后继续",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00106",
+          "remark": "纬密偏松，待复核",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00107",
+          "remark": "换色确认：\"深蓝\"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "00108",
+          "remark": "正式布面首段",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00109",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00110",
+          "remark": "手感确认",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00111",
+          "remark": "色号对照通过",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00112",
+          "remark": "备注里写\"试织结束\"也不算数",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00113",
+          "remark": "边组织稳定",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00114",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00115",
+          "remark": "连续织造",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG014",
+      "declaredTrial": 8,
+      "declaredOfficial": 4,
+      "officialFirstWeft": "01099",
+      "trial": [
+        {
+          "weftNo": "01091",
+          "remark": "起织点确认",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01092",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01093",
+          "remark": "张力微调后继续",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01094",
+          "remark": "纬密偏松，待复核",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01095",
+          "remark": "换色确认：\"深蓝\"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01096",
+          "remark": "接口处留 2mm 余量",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01097",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01098",
+          "remark": "边部纱尾清理",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "01099",
+          "remark": "边组织稳定",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01100",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01101",
+          "remark": "连续织造",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01102",
+          "remark": "送检取样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG015",
+      "declaredTrial": 8,
+      "declaredOfficial": 6,
+      "officialFirstWeft": "01106",
+      "trial": [
+        {
+          "weftNo": "01098",
+          "remark": "纬密偏松，待复核",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01099",
+          "remark": "换色确认：\"深蓝\"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01100",
+          "remark": "接口处留 2mm 余量",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01101",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01102",
+          "remark": "边部纱尾清理",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01103",
+          "remark": "对照标准样，色差可接受",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01104",
+          "remark": "备注含反斜杠 \\ 与引号 \"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01105",
+          "remark": "停车检查纬纱",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "01106",
+          "remark": "终检前留样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01107",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01108",
+          "remark": "正式布面首段",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01109",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01110",
+          "remark": "手感确认",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01111",
+          "remark": "色号对照通过",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG016",
+      "declaredTrial": 3,
+      "declaredOfficial": 7,
+      "officialFirstWeft": "00103",
+      "trial": [
+        {
+          "weftNo": "00100",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00101",
+          "remark": "边部纱尾清理",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00102",
+          "remark": "对照标准样，色差可接受",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "00103",
+          "remark": "色号对照通过",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00104",
+          "remark": "备注里写\"试织结束\"也不算数",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00105",
+          "remark": "边组织稳定",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00106",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00107",
+          "remark": "连续织造",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00108",
+          "remark": "送检取样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00109",
+          "remark": null,
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG017",
+      "declaredTrial": 7,
+      "declaredOfficial": 8,
+      "officialFirstWeft": "01119",
+      "trial": [
+        {
+          "weftNo": "01112",
+          "remark": "备注含反斜杠 \\ 与引号 \"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01113",
+          "remark": "停车检查纬纱",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01114",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01115",
+          "remark": "复核张力记录",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01116",
+          "remark": "起织点确认",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01117",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01118",
+          "remark": "张力微调后继续",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "01119",
+          "remark": "送检取样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01120",
+          "remark": null,
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01121",
+          "remark": "终检前留样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01122",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01123",
+          "remark": "正式布面首段",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01124",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01125",
+          "remark": "手感确认",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01126",
+          "remark": "色号对照通过",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG018",
+      "declaredTrial": 3,
+      "declaredOfficial": 8,
+      "officialFirstWeft": "01122",
+      "trial": [
+        {
+          "weftNo": "01119",
+          "remark": "复核张力记录",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01120",
+          "remark": "起织点确认",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01121",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "01122",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01123",
+          "remark": "手感确认",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01124",
+          "remark": "色号对照通过",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01125",
+          "remark": "备注里写\"试织结束\"也不算数",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01126",
+          "remark": "边组织稳定",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01127",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01128",
+          "remark": "连续织造",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01129",
+          "remark": "送检取样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG019",
+      "declaredTrial": 4,
+      "declaredOfficial": 6,
+      "officialFirstWeft": "00104",
+      "trial": [
+        {
+          "weftNo": "00100",
+          "remark": "张力微调后继续",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00101",
+          "remark": "纬密偏松，待复核",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00102",
+          "remark": "换色确认：\"深蓝\"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00103",
+          "remark": "接口处留 2mm 余量",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "00104",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00105",
+          "remark": "连续织造",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00106",
+          "remark": "送检取样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00107",
+          "remark": null,
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00108",
+          "remark": "终检前留样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00109",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG020",
+      "declaredTrial": 5,
+      "declaredOfficial": 6,
+      "officialFirstWeft": "01138",
+      "trial": [
+        {
+          "weftNo": "01133",
+          "remark": "接口处留 2mm 余量",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01134",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01135",
+          "remark": "边部纱尾清理",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01136",
+          "remark": "对照标准样，色差可接受",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01137",
+          "remark": "备注含反斜杠 \\ 与引号 \"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "01138",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01139",
+          "remark": "正式布面首段",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01140",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01141",
+          "remark": "手感确认",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01142",
+          "remark": "色号对照通过",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01143",
+          "remark": "备注里写\"试织结束\"也不算数",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG021",
+      "declaredTrial": 7,
+      "declaredOfficial": 8,
+      "officialFirstWeft": "01147",
+      "trial": [
+        {
+          "weftNo": "01140",
+          "remark": "对照标准样，色差可接受",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01141",
+          "remark": "备注含反斜杠 \\ 与引号 \"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01142",
+          "remark": "停车检查纬纱",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01143",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01144",
+          "remark": "复核张力记录",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01145",
+          "remark": "起织点确认",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01146",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "01147",
+          "remark": "备注里写\"试织结束\"也不算数",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01148",
+          "remark": "边组织稳定",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01149",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01150",
+          "remark": "连续织造",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01151",
+          "remark": "送检取样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01152",
+          "remark": null,
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01153",
+          "remark": "终检前留样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01154",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG022",
+      "declaredTrial": 8,
+      "declaredOfficial": 7,
+      "officialFirstWeft": "00108",
+      "trial": [
+        {
+          "weftNo": "00100",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00101",
+          "remark": "复核张力记录",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00102",
+          "remark": "起织点确认",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00103",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00104",
+          "remark": "张力微调后继续",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00105",
+          "remark": "纬密偏松，待复核",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00106",
+          "remark": "换色确认：\"深蓝\"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00107",
+          "remark": "接口处留 2mm 余量",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "00108",
+          "remark": null,
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00109",
+          "remark": "终检前留样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00110",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00111",
+          "remark": "正式布面首段",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00112",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00113",
+          "remark": "手感确认",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00114",
+          "remark": "色号对照通过",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG023",
+      "declaredTrial": 5,
+      "declaredOfficial": 5,
+      "officialFirstWeft": "01159",
+      "trial": [
+        {
+          "weftNo": "01154",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01155",
+          "remark": "张力微调后继续",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01156",
+          "remark": "纬密偏松，待复核",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01157",
+          "remark": "换色确认：\"深蓝\"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01158",
+          "remark": "接口处留 2mm 余量",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "01159",
+          "remark": "手感确认",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01160",
+          "remark": "色号对照通过",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01161",
+          "remark": "备注里写\"试织结束\"也不算数",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01162",
+          "remark": "边组织稳定",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01163",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG024",
+      "declaredTrial": 3,
+      "declaredOfficial": 9,
+      "officialFirstWeft": "01164",
+      "trial": [
+        {
+          "weftNo": "01161",
+          "remark": "换色确认：\"深蓝\"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01162",
+          "remark": "接口处留 2mm 余量",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01163",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "01164",
+          "remark": "连续织造",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01165",
+          "remark": "送检取样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01166",
+          "remark": null,
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01167",
+          "remark": "终检前留样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01168",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01169",
+          "remark": "正式布面首段",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01170",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01171",
+          "remark": "手感确认",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01172",
+          "remark": "色号对照通过",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG025",
+      "declaredTrial": 5,
+      "declaredOfficial": 7,
+      "officialFirstWeft": "00105",
+      "trial": [
+        {
+          "weftNo": "00100",
+          "remark": "边部纱尾清理",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00101",
+          "remark": "对照标准样，色差可接受",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00102",
+          "remark": "备注含反斜杠 \\ 与引号 \"",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00103",
+          "remark": "停车检查纬纱",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "00104",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "00105",
+          "remark": "正式布面首段",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00106",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00107",
+          "remark": "手感确认",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00108",
+          "remark": "色号对照通过",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00109",
+          "remark": "备注里写\"试织结束\"也不算数",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00110",
+          "remark": "边组织稳定",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "00111",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    },
+    {
+      "segmentId": "YG026",
+      "declaredTrial": 5,
+      "declaredOfficial": 4,
+      "officialFirstWeft": "01180",
+      "trial": [
+        {
+          "weftNo": "01175",
+          "remark": "停车检查纬纱",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01176",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01177",
+          "remark": "复核张力记录",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01178",
+          "remark": "起织点确认",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        },
+        {
+          "weftNo": "01179",
+          "remark": "试织结束",
+          "claim": "TRIAL",
+          "zone": "TRIAL"
+        }
+      ],
+      "official": [
+        {
+          "weftNo": "01180",
+          "remark": "边组织稳定",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01181",
+          "remark": "试织结束",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01182",
+          "remark": "连续织造",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        },
+        {
+          "weftNo": "01183",
+          "remark": "送检取样",
+          "claim": "CLOTH",
+          "zone": "OFFICIAL"
+        }
+      ]
+    }
+  ],
+  "cutPoints": [
+    {
+      "segmentId": "YG001",
+      "remark": [
+        {
+          "start": 42,
+          "end": 57
+        },
+        {
+          "start": 77,
+          "end": 89
+        },
+        {
+          "start": 109,
+          "end": 130
+        },
+        {
+          "start": 150,
+          "end": 174
+        },
+        {
+          "start": 194,
+          "end": 219
+        },
+        {
+          "start": 258,
+          "end": 276
+        },
+        {
+          "start": 296,
+          "end": 308
+        },
+        {
+          "start": 328,
+          "end": 340
+        },
+        {
+          "start": 360,
+          "end": 378
+        },
+        {
+          "start": 398,
+          "end": 438
+        },
+        {
+          "start": 458,
+          "end": 473
+        },
+        {
+          "start": 493,
+          "end": 505
+        },
+        {
+          "start": 525,
+          "end": 537
+        },
+        {
+          "start": 557,
+          "end": 569
+        }
+      ],
+      "tail": [
+        {
+          "start": 221,
+          "end": 239
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 242,
+          "end": 247
+        }
+      ]
+    },
+    {
+      "segmentId": "YG002",
+      "remark": [
+        {
+          "start": 613,
+          "end": 637
+        },
+        {
+          "start": 657,
+          "end": 682
+        },
+        {
+          "start": 702,
+          "end": 725
+        },
+        {
+          "start": 745,
+          "end": 757
+        },
+        {
+          "start": 796,
+          "end": 811
+        },
+        {
+          "start": 831,
+          "end": 843
+        },
+        {
+          "start": 863,
+          "end": 875
+        },
+        {
+          "start": 895,
+          "end": 907
+        },
+        {
+          "start": 944,
+          "end": 959
+        },
+        {
+          "start": 979,
+          "end": 991
+        },
+        {
+          "start": 1011,
+          "end": 1029
+        },
+        {
+          "start": 1049,
+          "end": 1061
+        }
+      ],
+      "tail": [
+        {
+          "start": 759,
+          "end": 777
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 780,
+          "end": 785
+        }
+      ]
+    },
+    {
+      "segmentId": "YG003",
+      "remark": [
+        {
+          "start": 1105,
+          "end": 1117
+        },
+        {
+          "start": 1137,
+          "end": 1155
+        },
+        {
+          "start": 1175,
+          "end": 1208
+        },
+        {
+          "start": 1247,
+          "end": 1262
+        },
+        {
+          "start": 1282,
+          "end": 1294
+        },
+        {
+          "start": 1314,
+          "end": 1332
+        },
+        {
+          "start": 1352,
+          "end": 1364
+        },
+        {
+          "start": 1384,
+          "end": 1396
+        },
+        {
+          "start": 1416,
+          "end": 1434
+        },
+        {
+          "start": 1454,
+          "end": 1494
+        },
+        {
+          "start": 1514,
+          "end": 1529
+        }
+      ],
+      "tail": [
+        {
+          "start": 1210,
+          "end": 1228
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 1231,
+          "end": 1236
+        }
+      ]
+    },
+    {
+      "segmentId": "YG004",
+      "remark": [
+        {
+          "start": 1573,
+          "end": 1607
+        },
+        {
+          "start": 1627,
+          "end": 1645
+        },
+        {
+          "start": 1665,
+          "end": 1677
+        },
+        {
+          "start": 1716,
+          "end": 1734
+        },
+        {
+          "start": 1754,
+          "end": 1794
+        },
+        {
+          "start": 1814,
+          "end": 1829
+        },
+        {
+          "start": 1849,
+          "end": 1861
+        },
+        {
+          "start": 1881,
+          "end": 1893
+        },
+        {
+          "start": 1913,
+          "end": 1925
+        },
+        {
+          "start": 1962,
+          "end": 1977
+        }
+      ],
+      "tail": [
+        {
+          "start": 1679,
+          "end": 1697
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 1700,
+          "end": 1705
+        }
+      ]
+    },
+    {
+      "segmentId": "YG005",
+      "remark": [
+        {
+          "start": 2021,
+          "end": 2039
+        },
+        {
+          "start": 2059,
+          "end": 2074
+        },
+        {
+          "start": 2094,
+          "end": 2106
+        },
+        {
+          "start": 2126,
+          "end": 2147
+        },
+        {
+          "start": 2167,
+          "end": 2191
+        },
+        {
+          "start": 2211,
+          "end": 2236
+        },
+        {
+          "start": 2256,
+          "end": 2279
+        },
+        {
+          "start": 2299,
+          "end": 2311
+        },
+        {
+          "start": 2350,
+          "end": 2362
+        },
+        {
+          "start": 2399,
+          "end": 2414
+        },
+        {
+          "start": 2434,
+          "end": 2446
+        },
+        {
+          "start": 2466,
+          "end": 2484
+        },
+        {
+          "start": 2504,
+          "end": 2516
+        }
+      ],
+      "tail": [
+        {
+          "start": 2313,
+          "end": 2331
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 2334,
+          "end": 2339
+        }
+      ]
+    },
+    {
+      "segmentId": "YG006",
+      "remark": [
+        {
+          "start": 2560,
+          "end": 2581
+        },
+        {
+          "start": 2601,
+          "end": 2625
+        },
+        {
+          "start": 2645,
+          "end": 2670
+        },
+        {
+          "start": 2690,
+          "end": 2713
+        },
+        {
+          "start": 2733,
+          "end": 2745
+        },
+        {
+          "start": 2765,
+          "end": 2783
+        },
+        {
+          "start": 2803,
+          "end": 2836
+        },
+        {
+          "start": 2856,
+          "end": 2890
+        },
+        {
+          "start": 2929,
+          "end": 2941
+        },
+        {
+          "start": 2961,
+          "end": 2973
+        },
+        {
+          "start": 2993,
+          "end": 3011
+        },
+        {
+          "start": 3031,
+          "end": 3071
+        },
+        {
+          "start": 3091,
+          "end": 3106
+        }
+      ],
+      "tail": [
+        {
+          "start": 2892,
+          "end": 2910
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 2913,
+          "end": 2918
+        }
+      ]
+    },
+    {
+      "segmentId": "YG007",
+      "remark": [
+        {
+          "start": 3150,
+          "end": 3173
+        },
+        {
+          "start": 3193,
+          "end": 3205
+        },
+        {
+          "start": 3225,
+          "end": 3243
+        },
+        {
+          "start": 3263,
+          "end": 3296
+        },
+        {
+          "start": 3316,
+          "end": 3350
+        },
+        {
+          "start": 3389,
+          "end": 3401
+        },
+        {
+          "start": 3421,
+          "end": 3433
+        },
+        {
+          "start": 3453,
+          "end": 3465
+        },
+        {
+          "start": 3502,
+          "end": 3517
+        }
+      ],
+      "tail": [
+        {
+          "start": 3352,
+          "end": 3370
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 3373,
+          "end": 3378
+        }
+      ]
+    },
+    {
+      "segmentId": "YG008",
+      "remark": [
+        {
+          "start": 3561,
+          "end": 3594
+        },
+        {
+          "start": 3614,
+          "end": 3648
+        },
+        {
+          "start": 3668,
+          "end": 3686
+        },
+        {
+          "start": 3706,
+          "end": 3718
+        },
+        {
+          "start": 3738,
+          "end": 3756
+        },
+        {
+          "start": 3795,
+          "end": 3807
+        },
+        {
+          "start": 3827,
+          "end": 3845
+        },
+        {
+          "start": 3865,
+          "end": 3877
+        },
+        {
+          "start": 3897,
+          "end": 3909
+        },
+        {
+          "start": 3929,
+          "end": 3947
+        },
+        {
+          "start": 3967,
+          "end": 4007
+        },
+        {
+          "start": 4027,
+          "end": 4042
+        }
+      ],
+      "tail": [
+        {
+          "start": 3758,
+          "end": 3776
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 3779,
+          "end": 3784
+        }
+      ]
+    },
+    {
+      "segmentId": "YG009",
+      "remark": [
+        {
+          "start": 4086,
+          "end": 4098
+        },
+        {
+          "start": 4118,
+          "end": 4136
+        },
+        {
+          "start": 4156,
+          "end": 4171
+        },
+        {
+          "start": 4191,
+          "end": 4203
+        },
+        {
+          "start": 4242,
+          "end": 4282
+        },
+        {
+          "start": 4302,
+          "end": 4317
+        },
+        {
+          "start": 4337,
+          "end": 4349
+        },
+        {
+          "start": 4369,
+          "end": 4381
+        },
+        {
+          "start": 4401,
+          "end": 4413
+        }
+      ],
+      "tail": [
+        {
+          "start": 4205,
+          "end": 4223
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 4226,
+          "end": 4231
+        }
+      ]
+    },
+    {
+      "segmentId": "YG010",
+      "remark": [
+        {
+          "start": 4457,
+          "end": 4469
+        },
+        {
+          "start": 4489,
+          "end": 4510
+        },
+        {
+          "start": 4530,
+          "end": 4554
+        },
+        {
+          "start": 4574,
+          "end": 4599
+        },
+        {
+          "start": 4619,
+          "end": 4642
+        },
+        {
+          "start": 4662,
+          "end": 4674
+        },
+        {
+          "start": 4730,
+          "end": 4745
+        },
+        {
+          "start": 4765,
+          "end": 4777
+        },
+        {
+          "start": 4797,
+          "end": 4815
+        },
+        {
+          "start": 4835,
+          "end": 4847
+        },
+        {
+          "start": 4867,
+          "end": 4879
+        },
+        {
+          "start": 4899,
+          "end": 4917
+        }
+      ],
+      "tail": [
+        {
+          "start": 4676,
+          "end": 4694
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 4697,
+          "end": 4702
+        }
+      ]
+    },
+    {
+      "segmentId": "YG011",
+      "remark": [
+        {
+          "start": 4961,
+          "end": 4986
+        },
+        {
+          "start": 5006,
+          "end": 5029
+        },
+        {
+          "start": 5049,
+          "end": 5061
+        },
+        {
+          "start": 5081,
+          "end": 5099
+        },
+        {
+          "start": 5119,
+          "end": 5152
+        },
+        {
+          "start": 5172,
+          "end": 5206
+        },
+        {
+          "start": 5226,
+          "end": 5244
+        },
+        {
+          "start": 5264,
+          "end": 5276
+        },
+        {
+          "start": 5315,
+          "end": 5327
+        },
+        {
+          "start": 5347,
+          "end": 5365
+        },
+        {
+          "start": 5385,
+          "end": 5425
+        },
+        {
+          "start": 5445,
+          "end": 5460
+        },
+        {
+          "start": 5480,
+          "end": 5492
+        }
+      ],
+      "tail": [
+        {
+          "start": 5278,
+          "end": 5296
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 5299,
+          "end": 5304
+        }
+      ]
+    },
+    {
+      "segmentId": "YG012",
+      "remark": [
+        {
+          "start": 5536,
+          "end": 5554
+        },
+        {
+          "start": 5574,
+          "end": 5607
+        },
+        {
+          "start": 5627,
+          "end": 5661
+        },
+        {
+          "start": 5681,
+          "end": 5699
+        },
+        {
+          "start": 5719,
+          "end": 5731
+        },
+        {
+          "start": 5751,
+          "end": 5769
+        },
+        {
+          "start": 5789,
+          "end": 5804
+        },
+        {
+          "start": 5843,
+          "end": 5855
+        },
+        {
+          "start": 5875,
+          "end": 5887
+        },
+        {
+          "start": 5924,
+          "end": 5939
+        },
+        {
+          "start": 5959,
+          "end": 5971
+        },
+        {
+          "start": 5991,
+          "end": 6009
+        }
+      ],
+      "tail": [
+        {
+          "start": 5806,
+          "end": 5824
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 5827,
+          "end": 5832
+        }
+      ]
+    },
+    {
+      "segmentId": "YG013",
+      "remark": [
+        {
+          "start": 6053,
+          "end": 6071
+        },
+        {
+          "start": 6091,
+          "end": 6103
+        },
+        {
+          "start": 6123,
+          "end": 6141
+        },
+        {
+          "start": 6161,
+          "end": 6176
+        },
+        {
+          "start": 6196,
+          "end": 6208
+        },
+        {
+          "start": 6228,
+          "end": 6249
+        },
+        {
+          "start": 6269,
+          "end": 6293
+        },
+        {
+          "start": 6313,
+          "end": 6338
+        },
+        {
+          "start": 6377,
+          "end": 6395
+        },
+        {
+          "start": 6415,
+          "end": 6427
+        },
+        {
+          "start": 6447,
+          "end": 6459
+        },
+        {
+          "start": 6479,
+          "end": 6497
+        },
+        {
+          "start": 6517,
+          "end": 6557
+        },
+        {
+          "start": 6577,
+          "end": 6592
+        },
+        {
+          "start": 6612,
+          "end": 6624
+        },
+        {
+          "start": 6644,
+          "end": 6656
+        }
+      ],
+      "tail": [
+        {
+          "start": 6340,
+          "end": 6358
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 6361,
+          "end": 6366
+        }
+      ]
+    },
+    {
+      "segmentId": "YG014",
+      "remark": [
+        {
+          "start": 6700,
+          "end": 6715
+        },
+        {
+          "start": 6735,
+          "end": 6747
+        },
+        {
+          "start": 6767,
+          "end": 6788
+        },
+        {
+          "start": 6808,
+          "end": 6832
+        },
+        {
+          "start": 6852,
+          "end": 6877
+        },
+        {
+          "start": 6897,
+          "end": 6920
+        },
+        {
+          "start": 6940,
+          "end": 6952
+        },
+        {
+          "start": 6972,
+          "end": 6990
+        },
+        {
+          "start": 7029,
+          "end": 7044
+        },
+        {
+          "start": 7064,
+          "end": 7076
+        },
+        {
+          "start": 7096,
+          "end": 7108
+        },
+        {
+          "start": 7128,
+          "end": 7140
+        }
+      ],
+      "tail": [
+        {
+          "start": 6992,
+          "end": 7010
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 7013,
+          "end": 7018
+        }
+      ]
+    },
+    {
+      "segmentId": "YG015",
+      "remark": [
+        {
+          "start": 7184,
+          "end": 7208
+        },
+        {
+          "start": 7228,
+          "end": 7253
+        },
+        {
+          "start": 7273,
+          "end": 7296
+        },
+        {
+          "start": 7316,
+          "end": 7328
+        },
+        {
+          "start": 7348,
+          "end": 7366
+        },
+        {
+          "start": 7386,
+          "end": 7419
+        },
+        {
+          "start": 7439,
+          "end": 7473
+        },
+        {
+          "start": 7493,
+          "end": 7511
+        },
+        {
+          "start": 7550,
+          "end": 7565
+        },
+        {
+          "start": 7585,
+          "end": 7597
+        },
+        {
+          "start": 7617,
+          "end": 7635
+        },
+        {
+          "start": 7655,
+          "end": 7667
+        },
+        {
+          "start": 7687,
+          "end": 7699
+        },
+        {
+          "start": 7719,
+          "end": 7737
+        }
+      ],
+      "tail": [
+        {
+          "start": 7513,
+          "end": 7531
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 7534,
+          "end": 7539
+        }
+      ]
+    },
+    {
+      "segmentId": "YG016",
+      "remark": [
+        {
+          "start": 7781,
+          "end": 7793
+        },
+        {
+          "start": 7813,
+          "end": 7831
+        },
+        {
+          "start": 7851,
+          "end": 7884
+        },
+        {
+          "start": 7923,
+          "end": 7941
+        },
+        {
+          "start": 7961,
+          "end": 8001
+        },
+        {
+          "start": 8021,
+          "end": 8036
+        },
+        {
+          "start": 8056,
+          "end": 8068
+        },
+        {
+          "start": 8088,
+          "end": 8100
+        },
+        {
+          "start": 8120,
+          "end": 8132
+        }
+      ],
+      "tail": [
+        {
+          "start": 7886,
+          "end": 7904
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 7907,
+          "end": 7912
+        }
+      ]
+    },
+    {
+      "segmentId": "YG017",
+      "remark": [
+        {
+          "start": 8193,
+          "end": 8227
+        },
+        {
+          "start": 8247,
+          "end": 8265
+        },
+        {
+          "start": 8285,
+          "end": 8297
+        },
+        {
+          "start": 8317,
+          "end": 8335
+        },
+        {
+          "start": 8355,
+          "end": 8370
+        },
+        {
+          "start": 8390,
+          "end": 8402
+        },
+        {
+          "start": 8422,
+          "end": 8443
+        },
+        {
+          "start": 8482,
+          "end": 8494
+        },
+        {
+          "start": 8531,
+          "end": 8546
+        },
+        {
+          "start": 8566,
+          "end": 8578
+        },
+        {
+          "start": 8598,
+          "end": 8616
+        },
+        {
+          "start": 8636,
+          "end": 8648
+        },
+        {
+          "start": 8668,
+          "end": 8680
+        },
+        {
+          "start": 8700,
+          "end": 8718
+        }
+      ],
+      "tail": [
+        {
+          "start": 8445,
+          "end": 8463
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 8466,
+          "end": 8471
+        }
+      ]
+    },
+    {
+      "segmentId": "YG018",
+      "remark": [
+        {
+          "start": 8762,
+          "end": 8780
+        },
+        {
+          "start": 8800,
+          "end": 8815
+        },
+        {
+          "start": 8835,
+          "end": 8847
+        },
+        {
+          "start": 8886,
+          "end": 8898
+        },
+        {
+          "start": 8918,
+          "end": 8930
+        },
+        {
+          "start": 8950,
+          "end": 8968
+        },
+        {
+          "start": 8988,
+          "end": 9028
+        },
+        {
+          "start": 9048,
+          "end": 9063
+        },
+        {
+          "start": 9083,
+          "end": 9095
+        },
+        {
+          "start": 9115,
+          "end": 9127
+        },
+        {
+          "start": 9147,
+          "end": 9159
+        }
+      ],
+      "tail": [
+        {
+          "start": 8849,
+          "end": 8867
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 8870,
+          "end": 8875
+        }
+      ]
+    },
+    {
+      "segmentId": "YG019",
+      "remark": [
+        {
+          "start": 9203,
+          "end": 9224
+        },
+        {
+          "start": 9244,
+          "end": 9268
+        },
+        {
+          "start": 9288,
+          "end": 9313
+        },
+        {
+          "start": 9333,
+          "end": 9356
+        },
+        {
+          "start": 9395,
+          "end": 9407
+        },
+        {
+          "start": 9427,
+          "end": 9439
+        },
+        {
+          "start": 9459,
+          "end": 9471
+        },
+        {
+          "start": 9508,
+          "end": 9523
+        },
+        {
+          "start": 9543,
+          "end": 9555
+        }
+      ],
+      "tail": [
+        {
+          "start": 9358,
+          "end": 9376
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 9379,
+          "end": 9384
+        }
+      ]
+    },
+    {
+      "segmentId": "YG020",
+      "remark": [
+        {
+          "start": 9599,
+          "end": 9622
+        },
+        {
+          "start": 9642,
+          "end": 9654
+        },
+        {
+          "start": 9674,
+          "end": 9692
+        },
+        {
+          "start": 9712,
+          "end": 9745
+        },
+        {
+          "start": 9765,
+          "end": 9799
+        },
+        {
+          "start": 9838,
+          "end": 9850
+        },
+        {
+          "start": 9870,
+          "end": 9888
+        },
+        {
+          "start": 9908,
+          "end": 9920
+        },
+        {
+          "start": 9940,
+          "end": 9952
+        },
+        {
+          "start": 9972,
+          "end": 9990
+        },
+        {
+          "start": 10010,
+          "end": 10050
+        }
+      ],
+      "tail": [
+        {
+          "start": 9801,
+          "end": 9819
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 9822,
+          "end": 9827
+        }
+      ]
+    },
+    {
+      "segmentId": "YG021",
+      "remark": [
+        {
+          "start": 10094,
+          "end": 10127
+        },
+        {
+          "start": 10147,
+          "end": 10181
+        },
+        {
+          "start": 10201,
+          "end": 10219
+        },
+        {
+          "start": 10239,
+          "end": 10251
+        },
+        {
+          "start": 10271,
+          "end": 10289
+        },
+        {
+          "start": 10309,
+          "end": 10324
+        },
+        {
+          "start": 10344,
+          "end": 10356
+        },
+        {
+          "start": 10395,
+          "end": 10435
+        },
+        {
+          "start": 10455,
+          "end": 10470
+        },
+        {
+          "start": 10490,
+          "end": 10502
+        },
+        {
+          "start": 10522,
+          "end": 10534
+        },
+        {
+          "start": 10554,
+          "end": 10566
+        },
+        {
+          "start": 10603,
+          "end": 10618
+        },
+        {
+          "start": 10638,
+          "end": 10650
+        }
+      ],
+      "tail": [
+        {
+          "start": 10358,
+          "end": 10376
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 10379,
+          "end": 10384
+        }
+      ]
+    },
+    {
+      "segmentId": "YG022",
+      "remark": [
+        {
+          "start": 10694,
+          "end": 10706
+        },
+        {
+          "start": 10726,
+          "end": 10744
+        },
+        {
+          "start": 10764,
+          "end": 10779
+        },
+        {
+          "start": 10799,
+          "end": 10811
+        },
+        {
+          "start": 10831,
+          "end": 10852
+        },
+        {
+          "start": 10872,
+          "end": 10896
+        },
+        {
+          "start": 10916,
+          "end": 10941
+        },
+        {
+          "start": 10961,
+          "end": 10984
+        },
+        {
+          "start": 11040,
+          "end": 11055
+        },
+        {
+          "start": 11075,
+          "end": 11087
+        },
+        {
+          "start": 11107,
+          "end": 11125
+        },
+        {
+          "start": 11145,
+          "end": 11157
+        },
+        {
+          "start": 11177,
+          "end": 11189
+        },
+        {
+          "start": 11209,
+          "end": 11227
+        }
+      ],
+      "tail": [
+        {
+          "start": 10986,
+          "end": 11004
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 11007,
+          "end": 11012
+        }
+      ]
+    },
+    {
+      "segmentId": "YG023",
+      "remark": [
+        {
+          "start": 11271,
+          "end": 11283
+        },
+        {
+          "start": 11303,
+          "end": 11324
+        },
+        {
+          "start": 11344,
+          "end": 11368
+        },
+        {
+          "start": 11388,
+          "end": 11413
+        },
+        {
+          "start": 11433,
+          "end": 11456
+        },
+        {
+          "start": 11495,
+          "end": 11507
+        },
+        {
+          "start": 11527,
+          "end": 11545
+        },
+        {
+          "start": 11565,
+          "end": 11605
+        },
+        {
+          "start": 11625,
+          "end": 11640
+        },
+        {
+          "start": 11660,
+          "end": 11672
+        }
+      ],
+      "tail": [
+        {
+          "start": 11458,
+          "end": 11476
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 11479,
+          "end": 11484
+        }
+      ]
+    },
+    {
+      "segmentId": "YG024",
+      "remark": [
+        {
+          "start": 11716,
+          "end": 11741
+        },
+        {
+          "start": 11761,
+          "end": 11784
+        },
+        {
+          "start": 11804,
+          "end": 11816
+        },
+        {
+          "start": 11855,
+          "end": 11867
+        },
+        {
+          "start": 11887,
+          "end": 11899
+        },
+        {
+          "start": 11936,
+          "end": 11951
+        },
+        {
+          "start": 11971,
+          "end": 11983
+        },
+        {
+          "start": 12003,
+          "end": 12021
+        },
+        {
+          "start": 12041,
+          "end": 12053
+        },
+        {
+          "start": 12073,
+          "end": 12085
+        },
+        {
+          "start": 12105,
+          "end": 12123
+        }
+      ],
+      "tail": [
+        {
+          "start": 11818,
+          "end": 11836
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 11839,
+          "end": 11844
+        }
+      ]
+    },
+    {
+      "segmentId": "YG025",
+      "remark": [
+        {
+          "start": 12167,
+          "end": 12185
+        },
+        {
+          "start": 12205,
+          "end": 12238
+        },
+        {
+          "start": 12258,
+          "end": 12292
+        },
+        {
+          "start": 12312,
+          "end": 12330
+        },
+        {
+          "start": 12350,
+          "end": 12362
+        },
+        {
+          "start": 12401,
+          "end": 12419
+        },
+        {
+          "start": 12439,
+          "end": 12451
+        },
+        {
+          "start": 12471,
+          "end": 12483
+        },
+        {
+          "start": 12503,
+          "end": 12521
+        },
+        {
+          "start": 12541,
+          "end": 12581
+        },
+        {
+          "start": 12601,
+          "end": 12616
+        },
+        {
+          "start": 12636,
+          "end": 12648
+        }
+      ],
+      "tail": [
+        {
+          "start": 12364,
+          "end": 12382
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 12385,
+          "end": 12390
+        }
+      ]
+    },
+    {
+      "segmentId": "YG026",
+      "remark": [
+        {
+          "start": 12692,
+          "end": 12710
+        },
+        {
+          "start": 12730,
+          "end": 12742
+        },
+        {
+          "start": 12762,
+          "end": 12780
+        },
+        {
+          "start": 12800,
+          "end": 12815
+        },
+        {
+          "start": 12835,
+          "end": 12847
+        },
+        {
+          "start": 12886,
+          "end": 12901
+        },
+        {
+          "start": 12921,
+          "end": 12933
+        },
+        {
+          "start": 12953,
+          "end": 12965
+        },
+        {
+          "start": 12985,
+          "end": 12997
+        }
+      ],
+      "tail": [
+        {
+          "start": 12849,
+          "end": 12867
+        }
+      ],
+      "firstOfficial": [
+        {
+          "start": 12870,
+          "end": 12875
+        }
+      ]
+    }
+  ],
+  "byteLength": 12999,
+  "lineCount": 370,
+  "weftCount": 318,
+  "trialLedger": [
+    {
+      "segmentId": "YG001",
+      "weftNo": "00100",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG001",
+      "weftNo": "00101",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG001",
+      "weftNo": "00102",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG001",
+      "weftNo": "00103",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG001",
+      "weftNo": "00104",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG002",
+      "weftNo": "01007",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG002",
+      "weftNo": "01008",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG002",
+      "weftNo": "01009",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG002",
+      "weftNo": "01010",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG003",
+      "weftNo": "01014",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG003",
+      "weftNo": "01015",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG003",
+      "weftNo": "01016",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG004",
+      "weftNo": "00100",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG004",
+      "weftNo": "00101",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG004",
+      "weftNo": "00102",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG005",
+      "weftNo": "01028",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG005",
+      "weftNo": "01029",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG005",
+      "weftNo": "01030",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG005",
+      "weftNo": "01031",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG005",
+      "weftNo": "01032",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG005",
+      "weftNo": "01033",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG005",
+      "weftNo": "01034",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG005",
+      "weftNo": "01035",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG006",
+      "weftNo": "01035",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG006",
+      "weftNo": "01036",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG006",
+      "weftNo": "01037",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG006",
+      "weftNo": "01038",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG006",
+      "weftNo": "01039",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG006",
+      "weftNo": "01040",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG006",
+      "weftNo": "01041",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG006",
+      "weftNo": "01042",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG007",
+      "weftNo": "00100",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG007",
+      "weftNo": "00101",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG007",
+      "weftNo": "00102",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG007",
+      "weftNo": "00103",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG007",
+      "weftNo": "00104",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG008",
+      "weftNo": "01049",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG008",
+      "weftNo": "01050",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG008",
+      "weftNo": "01051",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG008",
+      "weftNo": "01052",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG008",
+      "weftNo": "01053",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG009",
+      "weftNo": "01056",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG009",
+      "weftNo": "01057",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG009",
+      "weftNo": "01058",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG009",
+      "weftNo": "01059",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG010",
+      "weftNo": "00100",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG010",
+      "weftNo": "00101",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG010",
+      "weftNo": "00102",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG010",
+      "weftNo": "00103",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG010",
+      "weftNo": "00104",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG010",
+      "weftNo": "00105",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG011",
+      "weftNo": "01070",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG011",
+      "weftNo": "01071",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG011",
+      "weftNo": "01072",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG011",
+      "weftNo": "01073",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG011",
+      "weftNo": "01074",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG011",
+      "weftNo": "01075",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG011",
+      "weftNo": "01076",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG011",
+      "weftNo": "01077",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG012",
+      "weftNo": "01077",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG012",
+      "weftNo": "01078",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG012",
+      "weftNo": "01079",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG012",
+      "weftNo": "01080",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG012",
+      "weftNo": "01081",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG012",
+      "weftNo": "01082",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG012",
+      "weftNo": "01083",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG013",
+      "weftNo": "00100",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG013",
+      "weftNo": "00101",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG013",
+      "weftNo": "00102",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG013",
+      "weftNo": "00103",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG013",
+      "weftNo": "00104",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG013",
+      "weftNo": "00105",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG013",
+      "weftNo": "00106",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG013",
+      "weftNo": "00107",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG014",
+      "weftNo": "01091",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG014",
+      "weftNo": "01092",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG014",
+      "weftNo": "01093",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG014",
+      "weftNo": "01094",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG014",
+      "weftNo": "01095",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG014",
+      "weftNo": "01096",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG014",
+      "weftNo": "01097",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG014",
+      "weftNo": "01098",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG015",
+      "weftNo": "01098",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG015",
+      "weftNo": "01099",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG015",
+      "weftNo": "01100",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG015",
+      "weftNo": "01101",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG015",
+      "weftNo": "01102",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG015",
+      "weftNo": "01103",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG015",
+      "weftNo": "01104",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG015",
+      "weftNo": "01105",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG016",
+      "weftNo": "00100",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG016",
+      "weftNo": "00101",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG016",
+      "weftNo": "00102",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG017",
+      "weftNo": "01112",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG017",
+      "weftNo": "01113",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG017",
+      "weftNo": "01114",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG017",
+      "weftNo": "01115",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG017",
+      "weftNo": "01116",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG017",
+      "weftNo": "01117",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG017",
+      "weftNo": "01118",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG018",
+      "weftNo": "01119",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG018",
+      "weftNo": "01120",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG018",
+      "weftNo": "01121",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG019",
+      "weftNo": "00100",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG019",
+      "weftNo": "00101",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG019",
+      "weftNo": "00102",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG019",
+      "weftNo": "00103",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG020",
+      "weftNo": "01133",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG020",
+      "weftNo": "01134",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG020",
+      "weftNo": "01135",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG020",
+      "weftNo": "01136",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG020",
+      "weftNo": "01137",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG021",
+      "weftNo": "01140",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG021",
+      "weftNo": "01141",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG021",
+      "weftNo": "01142",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG021",
+      "weftNo": "01143",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG021",
+      "weftNo": "01144",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG021",
+      "weftNo": "01145",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG021",
+      "weftNo": "01146",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG022",
+      "weftNo": "00100",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG022",
+      "weftNo": "00101",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG022",
+      "weftNo": "00102",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG022",
+      "weftNo": "00103",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG022",
+      "weftNo": "00104",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG022",
+      "weftNo": "00105",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG022",
+      "weftNo": "00106",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG022",
+      "weftNo": "00107",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG023",
+      "weftNo": "01154",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG023",
+      "weftNo": "01155",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG023",
+      "weftNo": "01156",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG023",
+      "weftNo": "01157",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG023",
+      "weftNo": "01158",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG024",
+      "weftNo": "01161",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG024",
+      "weftNo": "01162",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG024",
+      "weftNo": "01163",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG025",
+      "weftNo": "00100",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG025",
+      "weftNo": "00101",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG025",
+      "weftNo": "00102",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG025",
+      "weftNo": "00103",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG025",
+      "weftNo": "00104",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG026",
+      "weftNo": "01175",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG026",
+      "weftNo": "01176",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG026",
+      "weftNo": "01177",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG026",
+      "weftNo": "01178",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    },
+    {
+      "segmentId": "YG026",
+      "weftNo": "01179",
+      "zone": "TRIAL",
+      "claim": "TRIAL"
+    }
+  ],
+  "clothLedger": [
+    {
+      "segmentId": "YG001",
+      "weftNo": "00105",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG001",
+      "weftNo": "00106",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG001",
+      "weftNo": "00107",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG001",
+      "weftNo": "00108",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG001",
+      "weftNo": "00109",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG001",
+      "weftNo": "00110",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG001",
+      "weftNo": "00111",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG001",
+      "weftNo": "00112",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG001",
+      "weftNo": "00113",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG002",
+      "weftNo": "01011",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG002",
+      "weftNo": "01012",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG002",
+      "weftNo": "01013",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG002",
+      "weftNo": "01014",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG002",
+      "weftNo": "01015",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG002",
+      "weftNo": "01016",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG002",
+      "weftNo": "01017",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG002",
+      "weftNo": "01018",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG002",
+      "weftNo": "01019",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG003",
+      "weftNo": "01017",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG003",
+      "weftNo": "01018",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG003",
+      "weftNo": "01019",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG003",
+      "weftNo": "01020",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG003",
+      "weftNo": "01021",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG003",
+      "weftNo": "01022",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG003",
+      "weftNo": "01023",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG003",
+      "weftNo": "01024",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG004",
+      "weftNo": "00103",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG004",
+      "weftNo": "00104",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG004",
+      "weftNo": "00105",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG004",
+      "weftNo": "00106",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG004",
+      "weftNo": "00107",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG004",
+      "weftNo": "00108",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG004",
+      "weftNo": "00109",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG004",
+      "weftNo": "00110",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG005",
+      "weftNo": "01036",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG005",
+      "weftNo": "01037",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG005",
+      "weftNo": "01038",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG005",
+      "weftNo": "01039",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG005",
+      "weftNo": "01040",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG005",
+      "weftNo": "01041",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG006",
+      "weftNo": "01043",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG006",
+      "weftNo": "01044",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG006",
+      "weftNo": "01045",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG006",
+      "weftNo": "01046",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG006",
+      "weftNo": "01047",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG007",
+      "weftNo": "00105",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG007",
+      "weftNo": "00106",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG007",
+      "weftNo": "00107",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG007",
+      "weftNo": "00108",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG007",
+      "weftNo": "00109",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG008",
+      "weftNo": "01054",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG008",
+      "weftNo": "01055",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG008",
+      "weftNo": "01056",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG008",
+      "weftNo": "01057",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG008",
+      "weftNo": "01058",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG008",
+      "weftNo": "01059",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG008",
+      "weftNo": "01060",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG009",
+      "weftNo": "01060",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG009",
+      "weftNo": "01061",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG009",
+      "weftNo": "01062",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG009",
+      "weftNo": "01063",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG009",
+      "weftNo": "01064",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG010",
+      "weftNo": "00106",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG010",
+      "weftNo": "00107",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG010",
+      "weftNo": "00108",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG010",
+      "weftNo": "00109",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG010",
+      "weftNo": "00110",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG010",
+      "weftNo": "00111",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG010",
+      "weftNo": "00112",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG011",
+      "weftNo": "01078",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG011",
+      "weftNo": "01079",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG011",
+      "weftNo": "01080",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG011",
+      "weftNo": "01081",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG011",
+      "weftNo": "01082",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG012",
+      "weftNo": "01084",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG012",
+      "weftNo": "01085",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG012",
+      "weftNo": "01086",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG012",
+      "weftNo": "01087",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG012",
+      "weftNo": "01088",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG012",
+      "weftNo": "01089",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG013",
+      "weftNo": "00108",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG013",
+      "weftNo": "00109",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG013",
+      "weftNo": "00110",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG013",
+      "weftNo": "00111",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG013",
+      "weftNo": "00112",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG013",
+      "weftNo": "00113",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG013",
+      "weftNo": "00114",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG013",
+      "weftNo": "00115",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG014",
+      "weftNo": "01099",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG014",
+      "weftNo": "01100",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG014",
+      "weftNo": "01101",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG014",
+      "weftNo": "01102",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG015",
+      "weftNo": "01106",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG015",
+      "weftNo": "01107",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG015",
+      "weftNo": "01108",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG015",
+      "weftNo": "01109",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG015",
+      "weftNo": "01110",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG015",
+      "weftNo": "01111",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG016",
+      "weftNo": "00103",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG016",
+      "weftNo": "00104",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG016",
+      "weftNo": "00105",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG016",
+      "weftNo": "00106",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG016",
+      "weftNo": "00107",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG016",
+      "weftNo": "00108",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG016",
+      "weftNo": "00109",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG017",
+      "weftNo": "01119",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG017",
+      "weftNo": "01120",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG017",
+      "weftNo": "01121",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG017",
+      "weftNo": "01122",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG017",
+      "weftNo": "01123",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG017",
+      "weftNo": "01124",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG017",
+      "weftNo": "01125",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG017",
+      "weftNo": "01126",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG018",
+      "weftNo": "01122",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG018",
+      "weftNo": "01123",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG018",
+      "weftNo": "01124",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG018",
+      "weftNo": "01125",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG018",
+      "weftNo": "01126",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG018",
+      "weftNo": "01127",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG018",
+      "weftNo": "01128",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG018",
+      "weftNo": "01129",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG019",
+      "weftNo": "00104",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG019",
+      "weftNo": "00105",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG019",
+      "weftNo": "00106",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG019",
+      "weftNo": "00107",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG019",
+      "weftNo": "00108",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG019",
+      "weftNo": "00109",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG020",
+      "weftNo": "01138",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG020",
+      "weftNo": "01139",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG020",
+      "weftNo": "01140",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG020",
+      "weftNo": "01141",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG020",
+      "weftNo": "01142",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG020",
+      "weftNo": "01143",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG021",
+      "weftNo": "01147",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG021",
+      "weftNo": "01148",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG021",
+      "weftNo": "01149",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG021",
+      "weftNo": "01150",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG021",
+      "weftNo": "01151",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG021",
+      "weftNo": "01152",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG021",
+      "weftNo": "01153",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG021",
+      "weftNo": "01154",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG022",
+      "weftNo": "00108",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG022",
+      "weftNo": "00109",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG022",
+      "weftNo": "00110",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG022",
+      "weftNo": "00111",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG022",
+      "weftNo": "00112",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG022",
+      "weftNo": "00113",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG022",
+      "weftNo": "00114",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG023",
+      "weftNo": "01159",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG023",
+      "weftNo": "01160",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG023",
+      "weftNo": "01161",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG023",
+      "weftNo": "01162",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG023",
+      "weftNo": "01163",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG024",
+      "weftNo": "01164",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG024",
+      "weftNo": "01165",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG024",
+      "weftNo": "01166",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG024",
+      "weftNo": "01167",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG024",
+      "weftNo": "01168",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG024",
+      "weftNo": "01169",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG024",
+      "weftNo": "01170",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG024",
+      "weftNo": "01171",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG024",
+      "weftNo": "01172",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG025",
+      "weftNo": "00105",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG025",
+      "weftNo": "00106",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG025",
+      "weftNo": "00107",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG025",
+      "weftNo": "00108",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG025",
+      "weftNo": "00109",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG025",
+      "weftNo": "00110",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG025",
+      "weftNo": "00111",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG026",
+      "weftNo": "01180",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG026",
+      "weftNo": "01181",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG026",
+      "weftNo": "01182",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    },
+    {
+      "segmentId": "YG026",
+      "weftNo": "01183",
+      "zone": "OFFICIAL",
+      "claim": "CLOTH"
+    }
+  ]
+}

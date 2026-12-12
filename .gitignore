@@ -23,3 +23,6 @@ __pycache__/
 *.log
 .env
 .env.*
+
+# local font source (subset woff2 lives in assets/fonts/)
+.assets/
